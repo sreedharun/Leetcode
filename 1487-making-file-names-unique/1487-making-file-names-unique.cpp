@@ -1,31 +1,24 @@
 class Solution {
 public:
     vector<string> getFolderNames(vector<string>& names) {
+        unordered_map<string,int> mp1;
         vector<string> res;
-        unordered_map<string,int> mp;
-        for(string s:names){
-            string newString=s;
-            int n=1;
-            bool flag=false;
-            while(mp[newString] != 0){
-                cout<<newString<<" ";
-                if(!flag){
-                    n=mp[newString];
-                    flag=true;
-                }
-                newString=s+"("+to_string(n)+")";
-                cout<<newString<<endl;
-                n++;
-            }
-            cout<<endl;
-            if(flag){
-                string val=s+"("+to_string(n-=1)+")";
-                mp[val]++;
-                res.push_back(val);
-            }else{
-                res.push_back(s);
-            }
-            mp[s]++;
+        for(int i=0;i<names.size();i++){
+            string fileName=names[i];
+            if(mp1.find(fileName) != mp1.end()){
+				int c=mp1[fileName];
+				string str=fileName+"(" +to_string(c) +")";
+				while(mp1[str]!=0){
+					c++;
+					str=fileName+"(" +to_string(c) +")";
+				}
+				mp1[fileName]=c+1;
+                res.push_back(str);
+                mp1[str]++;
+		    }else{
+			    mp1[fileName]++;
+                res.push_back(fileName);
+		    }
         }
         return res;
     }
