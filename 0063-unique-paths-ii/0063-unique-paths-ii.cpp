@@ -1,31 +1,21 @@
 class Solution {
 public:
-    int uniquePathsWithObstacles(vector<vector<int>>& obs) {
-        int r=obs.size();
-        int c=obs[0].size();
-        vector<vector<int>> dp(r+1,vector<int> (c+1));
-        int s=1;
-        for(int i=0;i<r;i++){
-            if(obs[i][0]==1){
-                s=0;
-            }
-            dp[i][0]=s;
+    int rec(int i,int j,vector<vector<int>>& obsta,vector<vector<int>>& dp){
+        if(i>=obsta.size() || j>=obsta[0].size() || obsta[i][j]==1){
+            return 0;
         }
-        int s1=1;
-        for(int j=0;j<c;j++){
-            if(obs[0][j]==1){
-                s1=0;
-            }
-            dp[0][j]=s1;
+        if(i==obsta.size()-1 && j==obsta[0].size()-1){
+            return 1;
         }
-        for(int i=1;i<r;i++){
-            for(int j=1;j<c;j++){
-                if(obs[i][j]==1){
-                    continue;
-                }
-                dp[i][j]=dp[i-1][j]+dp[i][j-1];
-            }
+        if(dp[i][j]!=-1){
+            return dp[i][j];
         }
-        return dp[r-1][c-1];
+        int r = rec(i,j+1,obsta,dp);
+        int l = rec(i+1,j,obsta,dp);
+        return dp[i][j]=l+r;
+    }
+    int uniquePathsWithObstacles(vector<vector<int>>& obstacleGrid) {
+        vector<vector<int>> dp(obstacleGrid.size(),vector<int> (obstacleGrid[0].size(),-1));
+        return rec(0,0,obstacleGrid,dp);
     }
 };
