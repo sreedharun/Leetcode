@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/sreedharun/Leetcode/tree/master/0226-invert-binary-tree) |
 | [0994-rotting-oranges](https://github.com/sreedharun/Leetcode/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/sreedharun/Leetcode/tree/master/1020-number-of-enclaves) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/sreedharun/Leetcode/tree/master/1091-shortest-path-in-binary-matrix) |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/sreedharun/Leetcode/tree/master/2328-number-of-increasing-paths-in-a-grid) |
 | [2596-check-knight-tour-configuration](https://github.com/sreedharun/Leetcode/tree/master/2596-check-knight-tour-configuration) |
 | [2685-count-the-number-of-complete-components](https://github.com/sreedharun/Leetcode/tree/master/2685-count-the-number-of-complete-components) |
@@ -128,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0875-koko-eating-bananas](https://github.com/sreedharun/Leetcode/tree/master/0875-koko-eating-bananas) |
 | [0994-rotting-oranges](https://github.com/sreedharun/Leetcode/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/sreedharun/Leetcode/tree/master/1020-number-of-enclaves) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/sreedharun/Leetcode/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1487-making-file-names-unique](https://github.com/sreedharun/Leetcode/tree/master/1487-making-file-names-unique) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/sreedharun/Leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/sreedharun/Leetcode/tree/master/2091-removing-minimum-and-maximum-from-array) |
@@ -185,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/sreedharun/Leetcode/tree/master/0200-number-of-islands) |
 | [0994-rotting-oranges](https://github.com/sreedharun/Leetcode/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/sreedharun/Leetcode/tree/master/1020-number-of-enclaves) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/sreedharun/Leetcode/tree/master/1091-shortest-path-in-binary-matrix) |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/sreedharun/Leetcode/tree/master/2328-number-of-increasing-paths-in-a-grid) |
 | [2596-check-knight-tour-configuration](https://github.com/sreedharun/Leetcode/tree/master/2596-check-knight-tour-configuration) |
 ## Union-Find
