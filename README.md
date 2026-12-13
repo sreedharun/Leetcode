@@ -237,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0211-design-add-and-search-words-data-structure](https://github.com/sreedharun/Leetcode/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/sreedharun/Leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1487-making-file-names-unique](https://github.com/sreedharun/Leetcode/tree/master/1487-making-file-names-unique) |
+| [1844-replace-all-digits-with-characters](https://github.com/sreedharun/Leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sreedharun/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/sreedharun/Leetcode/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/sreedharun/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
