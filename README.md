@@ -134,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1020-number-of-enclaves](https://github.com/sreedharun/Leetcode/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/sreedharun/Leetcode/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/sreedharun/Leetcode/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
+| [1470-shuffle-the-array](https://github.com/sreedharun/Leetcode/tree/master/1470-shuffle-the-array) |
 | [1487-making-file-names-unique](https://github.com/sreedharun/Leetcode/tree/master/1487-making-file-names-unique) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/sreedharun/Leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/sreedharun/Leetcode/tree/master/2091-removing-minimum-and-maximum-from-array) |
